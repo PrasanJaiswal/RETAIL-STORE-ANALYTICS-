@@ -13,6 +13,8 @@ Based on the data analysis, here are a couple of major insights:
 
 Women are the Primary Revenue Drivers: Women customers spend approximately 1.8x more than men. They currently represent the highest ROI segment for marketing and inventory investments.
 Growth Opportunity in the Men's Segment: The men's segment is under-penetrated compared to overall sales. While women-focused offers drive immediate short-term revenue, analyzing male buying behavior and expanding the men's product mix is a strategic step for long-term growth.
+
+
 How to check it out? 🛠️
 Download the JayRam Store Data Analysis.xlsx file.
 Open it in Microsoft Excel.
