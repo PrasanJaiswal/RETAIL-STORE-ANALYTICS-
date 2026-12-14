@@ -7,6 +7,8 @@ The Dashboard: A clear and interactive Excel dashboard showcasing key performanc
 
 The Data: The raw source data used for this analysis is included directly within the Excel file itself (JayRam Store Data Analysis(JayRam Store).xlsx).
 A Peek at the Dashboard 📸
+<img width="1537" height="471" alt="image" src="https://github.com/user-attachments/assets/9e954afc-fb7a-4aef-9558-46b5e59a3e13" />
+
 
 
 Retail Performance Dashboard
